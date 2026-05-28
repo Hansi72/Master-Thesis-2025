@@ -1,0 +1,14 @@
+gr-hansmod/build/
+gr-hansmod/CMakeFiles/
+gr-hansmod/CMakeCache.txt
+gr-hansmod/cmake_install.cmake
+gr-hansmod/cmake_uninstall.cmake
+gr-hansmod/Makefile
+gr-hansmod/compile_commands.json
+gr-hansmod/CTestTestfile.cmake
+gr-hansmod/install_manifest.txt
+
+# Ignore local python environments and caches
+gr-hansmod/.conda/
+**/__pycache__/
+**/*.pyc
